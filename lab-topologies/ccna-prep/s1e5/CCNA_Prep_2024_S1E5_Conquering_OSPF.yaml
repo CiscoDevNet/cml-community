@@ -684,7 +684,7 @@ nodes:
     hide_links: false
     id: n6
     image_definition: null
-    label: ' '
+    label: cr-sw
     node_definition: unmanaged_switch
     parameters: {}
     ram: null
@@ -817,7 +817,7 @@ links:
     i1: i3
     i2: i0
     conditioning: {}
-    label: cr-rtr1-Ethernet0/2<-> -port0
+    label: cr-rtr1-Ethernet0/2<->cr-sw-port0
 lab:
   description: |-
     Conquering OSPF: Optimize Your Network with OSPF
