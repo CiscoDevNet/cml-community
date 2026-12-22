@@ -2,7 +2,7 @@
 
 The `virl2-migrate-data.sh` script allows you to copy CML configuration, lab, node, and image data between two CML servers.  Copying can be done "online" whereby the data is copied directly from one system to another; or "offline" where the data is first archived, and then the archive can be transferred to the new system and then extracted.
 
-You can also use this script to migrate between supported CML versions.  The current release supports source servers running CML 2.6.x through 2.10.x and target servers running CML 2.8.x through 2.10.x.  Both online and offline workflows are supported, and the script auto-detects when a version migration (rather than a same-version copy) is required.
+You can also use this script to migrate between supported CML versions.  The current release supports source servers running CML 2.6.x through 2.11.x and target servers running CML 2.8.x through 2.11.x.  Both online and offline workflows are supported, and the script auto-detects when a version migration (rather than a same-version copy) is required.
 
 The script requires the following:
 
