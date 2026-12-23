@@ -19,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
 
       - name: Validations of node definitions
-        uses: thiagodnf/yaml-schema-checker@v0.0.8
+        uses: thiagodnf/yaml-schema-checker@228a5be72029114e3cd6301e0aaeef6b557fa033 # v0.0.8
         with:
           jsonSchemaFile: validation_schemas/node_definition.json
           yamlFiles: |
